@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send a mod to the gallery / Proposer un mod pour la galerie
+    url: https://github.com/spacetify-mod/gallery/issues/new?template=submit-mod.yml
+    about: Themes and extensions go to the gallery's own repository. / Les thèmes et extensions vont dans le dépôt de la galerie.
+  - name: A security problem / Un problème de sécurité
+    url: https://github.com/spacetify-mod/spacetify/security/policy
+    about: Please do not report it in public. / Merci de ne pas le signaler en public.

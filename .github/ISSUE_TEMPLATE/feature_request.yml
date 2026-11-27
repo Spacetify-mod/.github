@@ -1,0 +1,16 @@
+name: Suggest an idea / Proposer une idée
+description: Something spacetify could do. / Quelque chose que spacetify pourrait faire.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea / L'idée
+      description: What you would like, and why. / Ce que tu aimerais, et pourquoi.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else? / Autre chose ?
+      description: A Spicetify mod that does it, a picture, a link… / Un mod de Spicetify qui le fait, une image, un lien…

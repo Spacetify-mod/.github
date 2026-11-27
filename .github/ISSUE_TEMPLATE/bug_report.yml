@@ -1,0 +1,45 @@
+name: Report a problem / Signaler un problème
+description: Something does not work as it should. / Quelque chose ne marche pas comme prévu.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time! You can write in English or in French. / Merci de prendre le temps ! Tu peux écrire en français ou en anglais.
+
+        A theme or an extension of the gallery? Tell its author in [spacetify-mod/gallery](https://github.com/spacetify-mod/gallery/issues). / Un thème ou une extension de la galerie ? Préviens son auteur dans [spacetify-mod/gallery](https://github.com/spacetify-mod/gallery/issues).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Que s'est-il passé ?
+      description: What you did, what you expected, what you got. / Ce que tu as fait, ce que tu attendais, ce qui s'est passé.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: spacetify (Settings page, or `spacetify --version`) and Spotify (`spacetify status`). / spacetify (page Réglages, ou `spacetify --version`) et Spotify (`spacetify status`).
+      placeholder: spacetify 0.4.0, Spotify 1.3.10.2586
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System / Système
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `spacetify doctor` / Résultat de `spacetify doctor`
+      render: text
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else? / Autre chose ?
+      description: Screenshots, mods you use… Mind what a screenshot shows of your account. / Captures, mods utilisés… Attention à ce qu'une capture montre de ton compte.
