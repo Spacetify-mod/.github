@@ -39,8 +39,9 @@ ne disparaissent plus après les mises à jour de Spotify.*
 
 ### Links
 
+- [Website](https://spacetify-mod.github.io) · [en français](https://spacetify-mod.github.io/fr/)
 - [Download](https://github.com/spacetify-mod/spacetify/releases/latest)
-- [Getting started](https://github.com/spacetify-mod/spacetify#readme)
+- [Getting started](https://spacetify-mod.github.io/docs/install/)
 - [Write a theme](https://github.com/spacetify-mod/spacetify/blob/main/docs/themes.md) ·
   [Write an extension](https://github.com/spacetify-mod/spacetify/blob/main/docs/extensions.md)
 - [Send a mod to the gallery](https://github.com/spacetify-mod/gallery/issues/new?template=submit-mod.yml)
